@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Бункер · барбершоп в Краснодаре: стрижка и борода по записи</title>
+<meta name="description" content="Барбершоп Бункер в Краснодаре, мкр Славянский: мужская и детская стрижка, оформление бороды, камуфляж. Ежедневно 10:00-22:00, запись в WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Бункер">
+<meta property="og:title" content="Барбершоп в Краснодаре: стрижка и борода по записи">
+<meta property="og:description" content="Мужская стрижка, борода и камуфляж в мкр Славянском. Ежедневно 10:00-22:00, запись в WhatsApp.">
+<meta property="og:url" content="https://matros-smg.github.io/bunker-krd/">
+<meta property="og:image" content="https://matros-smg.github.io/bunker-krd/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high" media="(min-width: 861px)">
+<link rel="preload" as="image" href="assets/hero-m.webp" fetchpriority="high" media="(max-width: 860px)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%276%27 y=%275%27 width=%2720%27 height=%2714%27 rx=%274%27 fill=%27%23bd521a%27/%3E%3Crect x=%2714%27 y=%2719%27 width=%274%27 height=%276%27 fill=%27%23bd521a%27/%3E%3Crect x=%278%27 y=%2725%27 width=%2716%27 height=%273%27 rx=%271.5%27 fill=%27%23bd521a%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vibe.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Бункер","description":"Барбершоп в Краснодаре: мужская и детская стрижка, оформление бороды, камуфляж.","url":"https://matros-smg.github.io/bunker-krd/","image":"https://matros-smg.github.io/bunker-krd/assets/og.jpg","telephone":"+79892677548","openingHours":"Mo-Su 10:00-22:00","address":{"@type":"PostalAddress","streetAddress":"мкр Славянский, Заполярная ул., 37, корп. 4 (цокольный этаж)","addressLocality":"Краснодар","addressCountry":"RU"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"281","reviewCount":"156"},"sameAs":["https://yandex.ru/maps/org/bunker/166320417548/","https://vk.ru/public212372252"]}
+</script>
+<style>
+  /* ---- тема: шесть цветов, два шрифта --------------------------------- */
+  .v-page {
+    /* Бункер: палитра А (крем + графит), холст бетонно-серый, акцент сигнальный оранжевый.
+       #c4561c с белым текстом даёт 4,47:1 - затемнён на ступень до #bd521a (4,7:1) */
+    --v-canvas: #e9e7e2; --v-surface: #f5f4f1;
+    --v-ink: #23222a; --v-ink-soft: #55515a;
+    --v-accent: #bd521a; --v-accent-ink: #ffffff;
+    --star: #f2b100;
+    --v-font-display: "Unbounded", "Arial Black", system-ui, sans-serif;
+    --v-font-text: "Golos Text", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 45 42 40;
+    --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .08), 0 8px 22px rgb(var(--v-shadow-color) / .10);
+    --v-e2: 0 2px 6px rgb(var(--v-shadow-color) / .10), 0 22px 54px rgb(var(--v-shadow-color) / .16);
+    --v-radius: 12px;
+    --v-display-weight: 600;
+    --v-track-tight: -0.02em;
+    /* мелкие кегли не ниже 13 и 15 px */
+    --v-t-xs: clamp(0.8125rem, 0.79rem + 0.15vw, 0.85rem);
+    --v-t-sm: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+    /* полупрозрачные подложки считаем от палитры, чтобы смена палитры была одной правкой */
+    --v-canvas-85: color-mix(in oklab, var(--v-canvas) 85%, transparent);
+    --v-canvas-60: color-mix(in oklab, var(--v-canvas) 60%, transparent);
+    --v-accent-10: color-mix(in oklab, var(--v-accent) 10%, transparent);
+    /* hero лежит на светлом фото: для тёмной палитры (Б) эти пять переменных задать кремовыми, см. template.md */
+    --hero-ink: var(--v-ink);
+    --hero-wash: var(--v-canvas-60);
+    --hero-pill: var(--v-canvas-85);
+    --hero-card: var(--v-surface);
+    --hero-hair: var(--v-hair-strong);
+  }
+  html, body { background: #e9e7e2; }
+  .v-page .v-display { line-height: 1.04; }
+  .v-page .v-lede { font-weight: 400; }
+  .v-page .v-label { font-weight: 500; }
+  .v-page .v-btn { font-size: var(--v-t-base); font-weight: 600; }
+  .v-page h3 { font-weight: 600; }
+  /* телефон: подписи и лейблы не мельче 15 px */
+  @media (max-width: 860px) {
+    .hero__tel, .rows p, .turn__text, .poka__fig figcaption, .shift__win span, .shift__win em, .clock, .mas__facts, .plist .note, .incl li span, .terms,
+    .fact span, .reviews__meta, .reviews__rating, .reviews__fact, .close__hint, .close__meta, .foot { font-size: .95rem; }
+    .v-page .v-label { font-size: .9375rem; }
+  }
+
+  /* ---- шапка ------------------------------------------------------------ */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between;
+    padding: var(--v-3) var(--v-gutter); gap: var(--v-4);
+    background: linear-gradient(to bottom, var(--v-canvas-85), transparent);
+    transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out); }
+  .bar.is-scrolled { background: var(--v-canvas-85); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--v-hair); }
+  .bar__mark { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-base); letter-spacing: -.01em; text-decoration: none;
+    display: inline-flex; align-items: center; gap: .55em; min-height: 44px; white-space: nowrap; }
+  .bar__mark i { width: 1em; height: .9em; display: inline-block; position: relative; }
+  .bar__mark i::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 55%; border-radius: .22em; background: var(--v-accent); }
+  .bar__mark i::after { content: ""; position: absolute; left: 50%; bottom: 0; width: .16em; height: 45%; margin-left: -.08em; background: var(--v-accent); }
+  .bar__right { display: flex; align-items: center; gap: var(--v-4); }
+  .bar__tel { text-decoration: none; font-weight: 600; font-size: var(--v-t-sm); color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
+  @media (max-width: 700px) {
+    .bar__tel { display: none; }
+    .bar .v-btn { padding: 0 1em; min-height: 44px; font-size: .95rem; }
+    .bar__right { gap: var(--v-2); }
+  }
+  @media (max-width: 860px) { .bar.is-scrolled { background: color-mix(in oklab, var(--v-canvas) 96%, transparent); } }
+
+  /* ---- акт 1 · hero и «смена»: рабочее место мастера проходит день ----------- */
+  /* один кадр (зеркало с подсветкой, полка с инструментами) внутри <picture>: селектор движка .v-layer > img
+     не достаёт, позиционируем сами; запас 8 % по высоте под parallax −0,25; --hx/--hy - точка кадра, которую держим */
+  .hero__photo { position: absolute; inset: 0; overflow: hidden; --hx: 35%; --hy: 50%; }
+  .hero__stack img { position: absolute; max-width: none; left: 0; top: -4%; width: 100%; height: 108%; object-fit: cover; object-position: var(--hx) var(--hy); }
+  /* фирменный ход: свет на рабочем месте проходит день - два световых слоя поверх кадра проявляются от --v-p:
+     утро (холодный свет из окна слева) гаснет к p ≈ 0,3, вечер (тёплое низкое солнце справа, лёгкая виньетка) встаёт с p ≈ 0,5.
+     Цвета слоёв не из палитры - это свет, при смене палитры не трогать. */
+  .hero__light { position: absolute; inset: 0; z-index: 1; pointer-events: none; mix-blend-mode: multiply; }
+  .hero__light--morning { background: linear-gradient(100deg, rgb(178 196 216 / .62) 0%, rgb(178 196 216 / .3) 40%, rgb(178 196 216 / .08) 70%, transparent 100%);
+    opacity: calc(1 - clamp(0, var(--v-p, 0) / .3, 1)); }
+  .hero__light--eve { background: linear-gradient(262deg, rgb(255 176 96 / .78) 0%, rgb(255 190 120 / .42) 42%, rgb(226 190 150 / .2) 72%, rgb(200 170 140 / .16) 100%),
+      radial-gradient(120% 90% at 66% 46%, transparent 48%, rgb(96 60 30 / .28) 100%);
+    opacity: clamp(0, (var(--v-p, 0) - .5) / .35, 1); }
+  .hero__wash { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+    background: linear-gradient(to right, var(--hero-wash) 0%, transparent 46%); }
+  .hero__copy, .hero__note, .shift, .clock { color: var(--hero-ink); }
+  .hero__copy .v-lede, .hero__label, .shift .v-label, .shift__cta span, .shift__desc, .clock__time i, .clock__lbl { color: color-mix(in oklab, var(--hero-ink) 78%, transparent); }
+  .hero__copy { bottom: clamp(7rem, 18vh, 12rem); max-width: min(44rem, 86vw); }
+  .hero__label { display: block; margin-bottom: var(--v-4); }
+  .hero__copy .v-display { font-size: clamp(2.2rem, 1.2rem + 2.6vw, 3.5rem); line-height: 1.02; }
+  .hero__copy .v-lede { margin-top: var(--v-5); max-width: 42ch; }
+  .hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
+  .hero__tel { text-decoration: none; color: inherit; font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; gap: .35em; }
+  .hero__tel b { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+  .hero__note { position: absolute; z-index: 3; right: var(--v-gutter); top: clamp(5rem, 14vh, 9rem); text-align: right; display: grid; gap: .3em; font-size: var(--v-t-sm); }
+  .hero__note .v-nums { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: -.01em; }
+
+  /* расписание «Сегодня в кресле» встаёт на место оффера */
+  .shift { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(7rem, 18vh, 12rem); max-width: min(40rem, 86vw); display: grid; gap: var(--v-4); }
+  .shift .v-display--md { font-size: clamp(1.6rem, 1.1rem + 1.6vw, 2.5rem); }
+  .shift__list { display: grid; margin-top: var(--v-2); }
+  .shift__win { --on: clamp(0, min((var(--v-p, 0) - var(--a)) * 10 + 1, (var(--b) - var(--v-p, 0)) * 10 + 1), 1);
+    display: grid; grid-template-columns: 1rem 1fr auto; gap: .15em var(--v-4); align-items: baseline; padding: var(--v-3) var(--v-3); margin: 0 calc(-1 * var(--v-3)); border-top: 1px solid var(--hero-hair);
+    border-radius: var(--v-radius); background: color-mix(in oklab, var(--hero-card) calc(var(--on) * 100%), transparent);
+    box-shadow: 0 8px 22px rgb(var(--v-shadow-color) / calc(var(--on) * .12)); }
+  .shift__win:last-child { border-bottom: 1px solid var(--hero-hair); }
+  .shift__when { grid-column: 1; grid-row: 1 / span 2; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-sm); display: flex; align-items: center; gap: .5em; opacity: calc(.55 + .45 * var(--on)); }
+  .shift__when i { width: .55em; height: .55em; border-radius: 50%; background: var(--v-accent); transform: scale(calc(.3 + .7 * var(--on))); opacity: var(--on); }
+  .shift__win b { grid-column: 2; grid-row: 1; font-weight: 600; opacity: calc(.7 + .3 * var(--on)); }
+  .shift__desc { grid-column: 2; grid-row: 2; font-size: var(--v-t-sm); }
+  .shift__win em { grid-column: 3; grid-row: 1 / span 2; font-style: normal; font-weight: 600; font-size: var(--v-t-sm); white-space: nowrap; align-self: start; }
+  .shift__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-3) var(--v-5); margin-top: var(--v-2); }
+  .shift__cta span { font-size: var(--v-t-sm); max-width: 30ch; text-wrap: pretty; }
+
+  /* часы и шкала дня внизу сцены */
+  .clock { position: absolute; z-index: 3; left: var(--v-gutter); right: var(--v-gutter); bottom: clamp(1.5rem, 4vh, 3rem); display: grid; grid-template-columns: auto 1fr; align-items: center; gap: var(--v-4); font-size: var(--v-t-sm); }
+  .clock__time { display: inline-flex; align-items: baseline; gap: .5em; padding: .45em .8em; border-radius: 999px; background: var(--hero-pill); box-shadow: 0 0 0 1px var(--hero-hair); }
+  .clock__time b { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-base); font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+  .clock__time i { font-style: normal; }
+  .clock__rule { position: relative; height: 1.4rem; }
+  .clock__rule::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--hero-hair); }
+  .clock__ticks { position: absolute; inset: 0; display: flex; justify-content: space-between; }
+  .clock__ticks i { width: 1px; height: 100%; background: var(--hero-hair); transform: scaleY(.45); }
+  .clock__ticks i:first-child, .clock__ticks i:last-child { transform: none; }
+  .clock__mark { position: absolute; top: 50%; left: calc(var(--v-p, 0) * 100%); width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; background: var(--v-accent); box-shadow: 0 0 0 3px var(--hero-pill); text-decoration: none; }
+  .clock__fill { position: absolute; left: 0; top: 50%; height: 1px; width: calc(var(--v-p, 0) * 100%); background: var(--v-accent); }
+  .clock__lbl { position: absolute; top: 100%; margin-top: .2em; font-size: var(--v-t-xs); font-variant-numeric: tabular-nums; }
+  .clock__lbl--close { right: 0; }
+  @media (max-width: 860px) {
+    /* телефон: текст сверху на кремовом фоне, рабочее место в нижней половине (кадр 3:4), часы на фото */
+    .hero__photo { top: auto; height: 46svh; --hx: 50%; --hy: 50%; }
+    .hero__wash { display: none; }
+    .v-page .hero__copy { top: 5rem; bottom: auto; max-width: none; }
+    .hero__copy .v-display { font-size: clamp(1.6rem, 1.1rem + 2.6vw, 2rem); /* длинный H1 с городом: на ступень меньше --v-t-2xl, чтобы кнопка и телефон остались над фото */ }
+    .hero__copy .v-lede { font-size: var(--v-t-base); margin-top: var(--v-4); max-width: none; }
+    .hero__label { margin-bottom: var(--v-3); }
+    .hero__cta { margin-top: var(--v-5); gap: var(--v-2) var(--v-5); }
+    .hero__note { display: none; }
+    .shift { top: 4.6rem; bottom: auto; right: var(--v-gutter); max-width: none; gap: var(--v-2); }
+    .shift .v-display--md { font-size: var(--v-t-lg); }
+    .shift__list { margin-top: 0; }
+    .shift__win { grid-template-columns: .9rem 1fr auto; padding: var(--v-2) var(--v-2); margin: 0 calc(-1 * var(--v-2)); }
+    .shift__desc { display: none; }
+    .shift__cta { margin-top: var(--v-2); gap: var(--v-2) var(--v-4); }
+    .shift__cta span { display: none; } /* подсказка легла бы на кресло; на телефоне только кнопка */
+    .clock { bottom: 1.25rem; grid-template-columns: auto 1fr; gap: var(--v-3); } /* пилюля и шкала в одну строку: полка с инструментами остаётся над часами */
+    .clock__rule { height: 1.1rem; }
+    .clock__lbl { display: none; }
+  }
+  @media (max-width: 600px) and (max-height: 700px) { .hero__photo { height: 40svh; } .hero__copy .v-lede { display: none; } }
+
+  /* ---- акт 2 · «две недели»: цена бездействия и поворот ---------------------- */
+  .poka__head { display: grid; gap: var(--v-3); margin-bottom: var(--v-7); max-width: 56rem; }
+  .poka__head .v-display--lg { font-size: clamp(1.9rem, 1.2rem + 2.3vw, 3.3rem); }
+  .poka__grid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: var(--v-8) var(--v-9); align-items: start; }
+  .poka__fig { position: relative; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 4 / 3; background: var(--v-surface); }
+  .poka__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .poka__fig figcaption { position: absolute; left: var(--v-4); right: var(--v-4); bottom: var(--v-4); z-index: 1; font-size: var(--v-t-sm); color: var(--v-ink); max-width: 40ch;
+    padding: .6em .9em; border-radius: calc(var(--v-radius) - 4px); background: var(--v-canvas-85); box-shadow: 0 0 0 1px var(--v-hair); }
+  .rows li { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
+  .rows li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .rows h3 { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: var(--v-track-normal); line-height: 1.15; text-wrap: balance; }
+  .rows p { color: var(--v-ink-soft); max-width: 48ch; text-wrap: pretty; }
+  .turn { margin-top: var(--v-6); padding: var(--v-6); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1); display: grid; gap: var(--v-3); }
+  .turn__text { font-size: var(--v-t-lg); line-height: 1.35; text-wrap: pretty; }
+  .turn__text b { font-weight: 600; }
+  @media (max-width: 860px) {
+    .poka__head { margin-bottom: var(--v-6); }
+    .poka__grid { grid-template-columns: 1fr; gap: var(--v-6); }
+    .poka__fig { aspect-ratio: 4 / 3; }
+    .turn { padding: var(--v-5); }
+    .rows h3 { font-size: var(--v-t-base); }
+  }
+
+  /* ---- акт 3 · мастера: реплики встык, фото рук сменяется ------------------- */
+  .mas { height: 100%; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; padding: clamp(4.5rem, 11vh, 6.5rem) var(--v-gutter) clamp(2rem, 6vh, 4rem); gap: var(--v-5); }
+  .mas__head { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: var(--v-6); }
+  .mas__head .v-label { display: block; margin-bottom: var(--v-3); }
+  .mas__head .v-display--md { font-size: clamp(1.7rem, 1.2rem + 2vw, 2.9rem); }
+  .mas__index { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--v-3); font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-sm); font-variant-numeric: tabular-nums; }
+  .mas__index li { --on: clamp(0, min((var(--v-p, 0) - var(--a)) * 10 + 1, (var(--b) - var(--v-p, 0)) * 10 + 1), 1);
+    width: 2.6rem; height: 2.6rem; display: grid; place-items: center; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--v-hair-strong);
+    background: color-mix(in oklab, var(--v-accent) calc(var(--on) * 100%), transparent); color: color-mix(in oklab, var(--v-accent-ink) calc(var(--on) * 100%), var(--v-ink-soft)); }
+  .mas__body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: var(--v-9); align-items: center; min-height: 0; }
+  .mas__copy { position: relative; min-height: 22rem; }
+  .mas__one { position: absolute; inset: auto 0 0 0; display: grid; gap: var(--v-3); max-width: 40rem; }
+  .mas__one .v-label { color: var(--v-ink-soft); }
+  .mas__one .v-display--lg { font-size: clamp(2rem, 1.3rem + 2.6vw, 3.6rem); }
+  .mas__one p { color: var(--v-ink-soft); max-width: 46ch; text-wrap: pretty; }
+  .mas__facts { display: grid; gap: .3em; font-size: var(--v-t-sm); margin-top: var(--v-2); }
+  .mas__facts li { display: flex; flex-wrap: wrap; gap: .3em .6em; align-items: baseline; }
+  .mas__facts li::before { content: ""; width: 1.2rem; height: 1px; background: var(--v-accent); align-self: center; }
+  .mas__facts b { font-weight: 600; }
+  .mas__facts span { color: var(--v-ink-soft); }
+  .mas__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-3) var(--v-5); margin-top: var(--v-3); }
+  .mas__cta a:not(.v-btn) { color: var(--v-ink); font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; }
+  .mas__fig { position: relative; justify-self: end; width: min(100%, calc((100svh - 17rem) * .75), 30rem); aspect-ratio: 3 / 4; }
+  .mas__fig figure { position: absolute; inset: 0; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); background: var(--v-surface); }
+  .mas__fig img { width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 860px) {
+    .mas { grid-template-rows: auto 1fr; padding-top: 4.5rem; gap: var(--v-4); }
+    .mas__head { grid-template-columns: 1fr auto; align-items: center; }
+    .mas__head .v-display--md { font-size: var(--v-t-xl); }
+    .mas__head .v-label { margin-bottom: var(--v-1); }
+    .mas__index li { width: 2.1rem; height: 2.1rem; }
+    .mas__body { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; gap: var(--v-4); align-items: start; }
+    .mas__fig { order: -1; justify-self: start; width: 100%; aspect-ratio: auto; height: 32svh; }
+    .mas__copy { min-height: 0; }
+    .mas__one { inset: 0 0 auto 0; gap: var(--v-2); }
+    .mas__one .v-label { white-space: normal; }
+    .mas__one .v-display--lg { font-size: var(--v-t-xl); }
+    .mas__one p { font-size: var(--v-t-sm); }
+    .mas__cta { margin-top: var(--v-2); }
+  }
+  @media (max-width: 600px) and (max-height: 760px) { .mas__fig { height: 26svh; } .mas__one p { display: none; } }
+
+  /* ---- акт 4 · прайс: строки с временем и ценой, карточка «что входит» -------- */
+  .prices { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .6fr); gap: var(--v-9); align-items: start; }
+  .prices__head { display: grid; gap: var(--v-3); max-width: 46rem; margin-bottom: var(--v-6); }
+  .plist li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--v-1) var(--v-6); align-items: baseline; padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); }
+  .plist li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .plist .name { grid-row: 1; grid-column: 1; font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-base); letter-spacing: var(--v-track-normal); line-height: 1.2; }
+  .plist .time { grid-row: 1; grid-column: 2; color: var(--v-ink-soft); font-size: var(--v-t-sm); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .plist .price { grid-row: 1; grid-column: 2; font-weight: 600; font-size: var(--v-t-base); white-space: nowrap; min-width: 7ch; text-align: right; }
+  .plist .note { grid-row: 2; grid-column: 1 / span 3; font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 60ch; text-wrap: pretty; }
+  .terms { margin-top: var(--v-6); display: grid; gap: var(--v-3); font-size: var(--v-t-sm); max-width: 60ch; }
+  .terms li { display: grid; grid-template-columns: auto 1fr; gap: var(--v-3); align-items: baseline; }
+  .terms li::before { content: ""; width: 1.4rem; height: 1px; background: var(--v-accent); align-self: center; }
+  .terms b { font-weight: 600; }
+  .prices__aside { position: sticky; top: clamp(5rem, 12vh, 7rem); }
+  .incl { padding: var(--v-6); border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e2); display: grid; gap: var(--v-4); }
+  .incl li { padding: var(--v-3) 0; border-top: 1px solid var(--v-hair); display: grid; gap: .2em; }
+  .incl li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .incl li b { font-weight: 600; }
+  .incl li span { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .incl .cta { display: flex; flex-wrap: wrap; gap: var(--v-3); align-items: center; }
+  @media (max-width: 1100px) { .prices { grid-template-columns: minmax(0, 1.3fr) minmax(0, .8fr); gap: var(--v-7); } }
+  @media (max-width: 860px) {
+    .prices { grid-template-columns: 1fr; gap: var(--v-7); }
+    .prices__aside { position: static; }
+    .incl { padding: var(--v-5); }
+    .plist li { grid-template-columns: minmax(0, 1fr) auto; }
+    .plist .time { grid-row: 2; grid-column: 1; }
+    .plist .note { grid-row: 3; grid-column: 1 / span 2; }
+    .plist .price { grid-column: 2; }
+  }
+
+  /* ---- акт 5 · в кресле: широкий кадр с параллаксом, факты ------------------- */
+  .atm__fig { position: relative; aspect-ratio: 21 / 9; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); background: var(--v-surface); margin-bottom: var(--v-8); }
+  .atm__fig .v-layer { inset: -18% 0; }
+  .atm__fig img { width: 100%; height: 100%; left: 0; top: 0; object-fit: cover; object-position: 50% 55%; }
+  .atm { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: var(--v-7) var(--v-9); align-items: start; }
+  .atm__head { display: grid; gap: var(--v-3); position: sticky; top: clamp(5rem, 12vh, 7rem); }
+  .atm__head p { color: var(--v-ink-soft); max-width: 34ch; text-wrap: pretty; }
+  .fact { padding: var(--v-5) 0; border-top: 1px solid var(--v-hair); display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1fr); gap: var(--v-2) var(--v-6); align-items: baseline; }
+  .fact:last-child { border-bottom: 1px solid var(--v-hair); }
+  .fact b { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-lg); letter-spacing: var(--v-track-normal); line-height: 1.15; }
+  .fact span { color: var(--v-ink-soft); text-wrap: pretty; max-width: 48ch; }
+  @media (max-width: 860px) {
+    .atm__fig { aspect-ratio: 4 / 3; margin-bottom: var(--v-6); }
+    .atm { grid-template-columns: 1fr; gap: var(--v-5); }
+    .atm__head { position: static; }
+    .fact { grid-template-columns: 1fr; gap: var(--v-1); }
+    .fact b { font-size: var(--v-t-base); }
+  }
+
+  /* ---- акт 6 · отзывы с Яндекс.Карт (честные слоты) -------------------------- */
+  @property --r { syntax: "<number>"; inherits: false; initial-value: 0; }
+  .reviews__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--v-6) var(--v-8); align-items: end; margin-bottom: var(--v-7); }
+  .reviews__head .v-label { display: block; margin-bottom: var(--v-3); }
+  .reviews__rating { display: grid; grid-template-columns: auto auto; gap: var(--v-1) var(--v-4); align-items: center; font-size: var(--v-t-sm); }
+  .reviews__num { grid-row: 1 / span 2; font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-2xl); line-height: 1; color: var(--v-ink); letter-spacing: -.02em; }
+  .reviews__rating a { color: var(--v-ink); display: inline-block; padding-block: .55em; }
+  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--star) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
+  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
+  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .reviews__item--big .reviews__text { font-size: var(--v-t-lg); line-height: 1.4; }
+  .reviews__text { text-wrap: pretty; }
+  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
+  .reviews__fact { margin-top: var(--v-2); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  @media (max-width: 860px) {
+    .reviews__list { grid-template-columns: 1fr; }
+    .reviews__head { grid-template-columns: 1fr; align-items: start; margin-bottom: var(--v-6); }
+    .reviews__rating { grid-template-columns: auto 1fr; }
+    .reviews__num { font-size: var(--v-t-xl); }
+  }
+
+  /* ---- акт 7 · запись (финал держит реплику, футер внутри сцены) ---------- */
+  .close { height: 100%; display: grid; grid-template-rows: 1fr auto; padding: 0 var(--v-gutter);
+    background: radial-gradient(60rem 40rem at calc(var(--v-mx, .5) * 100%) calc(var(--v-my, .5) * 100%), var(--v-accent-10), transparent 60%); }
+  .close__inner { align-self: center; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: var(--v-8); align-items: end; padding-top: var(--v-9); }
+  .close__inner .v-display { margin-bottom: var(--v-5); }
+  .close__inner .v-lede { max-width: 40ch; }
+  .close__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); margin-top: var(--v-6); }
+  .close__tel { font-family: var(--v-font-display); font-weight: 500; font-size: var(--v-t-xl); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; color: var(--v-ink); letter-spacing: -.01em; }
+  .close__hint { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); max-width: 46ch; }
+  .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__meta b { color: var(--v-ink); font-weight: 600; display: block; font-size: var(--v-t-xs); letter-spacing: var(--v-track-wide); text-transform: uppercase; margin-bottom: .2em; }
+  .close__meta a { color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; }
+  .foot { display: flex; justify-content: space-between; gap: var(--v-4); padding: var(--v-6) 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); flex-wrap: wrap; }
+  @media (max-width: 860px) {
+    .close { padding-bottom: env(safe-area-inset-bottom); }
+    .close__inner { grid-template-columns: 1fr; gap: var(--v-6); padding-top: var(--v-8); align-items: start; }
+    .close__tel { font-size: var(--v-t-lg); }
+    .foot { font-size: .95rem; }
+    .close__meta b { font-size: .9375rem; }
+    .foot__more { display: none; }
+  }
+
+  /* ==== Бункер: правки поверх каркаса ==== */
+  /* крючок: отзыв Олега Р. на главном фото */
+  .quote { position: absolute; z-index: 4; right: clamp(1.25rem, 3.5vw, 4.5rem); top: clamp(5.5rem, 13vh, 8.5rem); width: clamp(240px, 21vw, 310px); margin: 0;
+    padding: var(--v-4) var(--v-4) var(--v-3); border-radius: var(--v-radius); background: var(--v-surface); color: var(--v-ink);
+    box-shadow: var(--v-e2); transform: rotate(1.5deg); font-size: .9rem; line-height: 1.4; }
+  .quote p { font-family: var(--v-font-display); font-weight: 500; font-size: 1rem; line-height: 1.32; margin: .45rem 0 .6rem; text-wrap: pretty; }
+  .quote small { display: block; font-size: .8rem; color: var(--v-ink-soft); }
+  .quote small b { color: var(--v-ink); font-weight: 600; }
+  .hero__rate { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; margin-top: var(--v-5); font-size: var(--v-t-sm); }
+  .hero__rate b { font-family: var(--v-font-display); font-weight: 600; font-size: var(--v-t-lg); line-height: 1; }
+  .hero__rate a { color: inherit; text-underline-offset: .18em; display: inline-flex; align-items: center; min-height: 40px; }
+  .hero__rate .reviews__stars { --size: 1.15rem; }
+  .hero__cta { gap: var(--v-2) var(--v-5); }
+  .hero__alt { display: flex; flex-wrap: wrap; gap: 0 var(--v-5); }
+  @media (max-height: 760px) and (min-width: 861px) { .quote { top: 4.6rem; } .hero__copy .v-lede { margin-top: var(--v-3); } .hero__rate { margin-top: var(--v-3); } .hero__cta { margin-top: var(--v-4); } }
+  @media (max-height: 680px) and (min-width: 861px) { .hero__copy { bottom: 5.5rem; } .hero__copy .v-display { font-size: clamp(2rem, 1.2rem + 2.2vw, 3rem); } .hero__label { margin-bottom: var(--v-3); } }
+  @media (max-width: 860px) {
+    .quote { top: auto; right: 4vw; bottom: 4.6rem; width: min(70vw, 300px); padding: .6rem .75rem .5rem; transform: rotate(-1.5deg); }
+    .quote p { font-size: .9rem; margin: .25rem 0 .35rem; }
+    .quote small { font-size: .8rem; }
+    .hero__rate { margin-top: var(--v-3); }
+    .hero__rate b { font-size: var(--v-t-base); }
+    .hero__cta { margin-top: var(--v-4); }
+  }
+  @media (max-width: 860px) and (max-height: 760px) { .quote p { font-size: .82rem; line-height: 1.25; } .quote { width: min(66vw, 270px); bottom: 3.9rem; } }
+  @media (max-width: 380px) { .hero__copy .v-display { font-size: 1.5rem; } .quote { width: 74vw; } }
+  @media (max-width: 360px) { .v-page .bar__mark { font-size: 1rem; gap: .35em; } .v-page .bar .v-btn { padding: 0 .8em; font-size: .9rem; } }
+
+  /* расписание на первом экране: три главные позиции прайса, без «утро/день/вечер» */
+  .shift__note { font-size: var(--v-t-sm); }
+  /* про Бункер */
+  .rows q { quotes: none; }
+  .turn__src { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  /* мастера из отзывов: цитата вместо выдуманного описания */
+  .mas__quote { font-size: var(--v-t-base); line-height: 1.45; max-width: 46ch; text-wrap: pretty; color: var(--v-ink); }
+  .mas__src { font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .mas__src b { color: var(--v-ink); font-weight: 600; }
+  @media (max-width: 860px) { .mas__quote { font-size: var(--v-t-sm); } }
+  @media (max-width: 600px) and (max-height: 760px) { .mas__quote { font-size: .9rem; line-height: 1.35; } }
+
+  /* работы: 6 фото с карточки, лупа */
+  .works__head { max-width: 46rem; margin-bottom: var(--v-7); display: grid; gap: var(--v-3); }
+  .works__head p { color: var(--v-ink-soft); }
+  .works { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: auto; gap: var(--v-4); }
+  .work { position: relative; margin: 0; cursor: zoom-in; border-radius: var(--v-radius); overflow: hidden; background: var(--v-surface); box-shadow: var(--v-e1); aspect-ratio: 3 / 4; outline-offset: 3px; }
+  .work:first-child { grid-column: span 2; grid-row: span 2; }
+  .work img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s var(--v-ease-out); }
+  .work:hover img, .work:focus-visible img { transform: scale(1.04); }
+  .work figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.2rem var(--v-3) var(--v-3); font-size: var(--v-t-xs); line-height: 1.3; color: #fff; background: linear-gradient(to top, rgb(20 19 24 / .86), rgb(20 19 24 / 0)); }
+  .work__zoom { position: absolute; top: .6rem; right: .6rem; width: 2.25rem; height: 2.25rem; display: grid; place-items: center; border-radius: 50%; background: rgb(245 244 241 / .94); color: var(--v-ink); box-shadow: 0 2px 10px rgb(0 0 0 / .25); }
+  @media (max-width: 860px) { .works { grid-template-columns: repeat(2, 1fr); gap: var(--v-3); } .work figcaption { font-size: .85rem; padding-top: 1.6rem; } }
+  .lb { position: fixed; inset: 0; z-index: 100; display: none; background: rgb(24 23 28 / .9); }
+  .lb.is-open { display: block; }
+  .lb__scroll { position: absolute; inset: 0; overflow: auto; display: grid; place-items: center; padding: 3.5rem 1rem 4.5rem; -webkit-overflow-scrolling: touch; }
+  .lb__scroll.is-zoom { place-items: start; }
+  .lb__img { display: block; width: auto; max-width: min(92vw, 1000px); max-height: calc(100svh - 8rem); border-radius: 10px; cursor: zoom-in; box-shadow: 0 30px 80px rgb(0 0 0 / .4); background: #fff; }
+  .lb__scroll.is-zoom .lb__img { max-width: none; max-height: none; cursor: zoom-out; }
+  .lb__cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 1rem 4.5rem; text-align: center; color: #f3f2ee; font-size: .95rem; pointer-events: none; text-wrap: balance; }
+  .lb__btn { position: absolute; z-index: 2; width: 48px; height: 48px; border: 0; border-radius: 50%; background: rgb(245 244 241 / .95); color: #23222a; display: grid; place-items: center; cursor: pointer; font: inherit; box-shadow: 0 4px 16px rgb(0 0 0 / .3); }
+  .lb__btn:focus-visible { outline: 3px solid #f2b100; outline-offset: 2px; }
+  .lb__close { top: .8rem; right: .8rem; }
+  .lb__prev { left: .8rem; top: 50%; margin-top: -24px; }
+  .lb__next { right: .8rem; top: 50%; margin-top: -24px; }
+  @media (max-width: 640px) { .lb__prev, .lb__next { top: auto; bottom: .7rem; margin: 0; } }
+
+  /* прайс с карточки: без длительности, карточка справа с фото */
+  .prices__fresh { display: inline-block; justify-self: start; padding: .3rem .75rem; border-radius: 999px; font-size: var(--v-t-xs); color: var(--v-ink); box-shadow: inset 0 0 0 1px var(--v-hair-strong); }
+  .incl__img { border-radius: calc(var(--v-radius) - 4px); overflow: hidden; aspect-ratio: 4 / 3; margin: 0; }
+  .incl__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .incl p { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .incl .cta a:not(.v-btn) { color: var(--v-ink); font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; }
+
+  /* отзывы: заметная кнопка на карточку */
+  .reviews__head .reviews__rating { grid-template-columns: auto auto; }
+  .reviews__more { grid-column: 1 / -1; margin-top: var(--v-2); }
+  .reviews__more.v-btn { background: transparent; color: var(--v-ink); box-shadow: inset 0 0 0 1.5px var(--v-ink); }
+  .v-page a.reviews__more.v-btn { color: var(--v-ink); }
+  .reviews__list { grid-template-columns: 1.3fr 1fr 1fr; }
+  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } .reviews__more { justify-self: start; } }
+
+  /* финал */
+  .close__alt { color: var(--v-ink); font-size: var(--v-t-sm); display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: .18em; }
+  .foot a { color: inherit; }
+  .foot__vk { display: inline-flex; align-items: center; gap: .4em; text-decoration: none; min-height: 32px; }
+  .foot__vk svg { width: 22px; height: 22px; }
+
+  .demo-badge { display: inline-block; margin-left: .2em; padding: .22rem .55rem; font-family: var(--v-font-text); border-radius: 999px; background: #23222a; color: #f5f4f1; font-size: .78rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; pointer-events: none; line-height: 1.2; }
+
+  /* телефон: кнопка и Telegram над фото, звонок - в шапке финала */
+  @media (max-width: 860px) {
+    .hero__photo { height: 42svh; }
+    .hero__tel--call, .hide-s { display: none; }
+    .hero__copy .v-lede { font-size: var(--v-t-sm); margin-top: var(--v-3); }
+    .hero__cta { flex-wrap: nowrap; }
+    .hero__alt { flex-wrap: nowrap; }
+  }
+  /* зал ожидания: кадр 3:2 целиком, без лишнего увеличения */
+  .atm__fig { aspect-ratio: 2 / 1; }
+  .atm__fig .v-layer { inset: -10% 0; }
+  .atm__fig img { object-position: 50% 50%; }
+  .lb__cap { font-family: "Golos Text", "Segoe UI", system-ui, sans-serif; }
+  .hero__tel { white-space: nowrap; }
+  @media (max-width: 380px) { .quote p { font-size: .8rem; line-height: 1.25; } .quote { width: 72vw; } .quote small { font-size: .74rem; } }
+  /* финал на низких телефонах: футер с ВК остаётся в кадре */
+  @media (max-width: 860px) and (max-height: 760px) {
+    .close__inner { padding-top: 4.6rem; gap: var(--v-4); }
+    .close__inner .v-display { margin-bottom: var(--v-3); }
+    .close__inner .v-lede { font-size: var(--v-t-sm); }
+    .close__cta { margin-top: var(--v-3); gap: var(--v-2) var(--v-4); }
+    .close__meta { gap: var(--v-1); }
+    .close__meta a, .close__alt { min-height: 38px; }
+    .foot { padding: var(--v-3) 0; gap: var(--v-2); }
+  }
+  @media (max-width: 860px) and (max-height: 680px) { .close__inner .v-lede { display: none; } .close__meta span:nth-child(1) { display: none; } }
+  @media (max-width: 860px) { .work:first-child { grid-column: auto; grid-row: auto; } }
+  @media (max-width: 600px) and (max-height: 760px) { .mas__fig { height: 22svh; } .mas__one p.mas__quote { display: block; font-size: .85rem; line-height: 1.35; } .mas__one p.mas__src { display: block; font-size: .8rem; } }
+  @media (max-width: 400px) { .mas__index { gap: .35rem; } .mas__index li { width: 1.9rem; height: 1.9rem; } .mas__head { gap: var(--v-3); } }
+  .shift__win { grid-template-columns: 1rem minmax(0, 1fr) auto; }
+  @media (max-width: 860px) { .shift__win { grid-template-columns: .9rem minmax(0, 1fr) auto; } .reviews__head .reviews__rating { grid-template-columns: auto minmax(0, 1fr); } .reviews__more { max-width: 100%; white-space: normal; text-align: center; line-height: 1.25; padding-block: .6em; } }
+  @media (max-width: 380px) { .shift__win b, .shift__win em { font-size: .9rem; } .shift__win { gap: .15em var(--v-3); } }
+  @media (max-width: 340px) { .mas__index { gap: .25rem; } .mas__index li { width: 1.7rem; height: 1.7rem; } .mas__head .v-label { font-size: .85rem; } }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+
+  <header class="bar">
+    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>Бункер<span class="demo-badge">Демо</span></a>
+    <nav class="bar__right" aria-label="Быстрые ссылки">
+      <a class="bar__tel" href="tel:+79892677548">+7 (989) 267-75-48</a>
+      <a class="v-btn" href="https://wa.me/79892677548?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%2C%20%D0%BD%D0%B0%D1%88%D1%91%D0%BB%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5." target="_blank" rel="noopener">Записаться</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1 · УЗНАВАНИЕ: рабочее место барбера проходит день (10:00-22:00), оффер сменяется тремя позициями прайса -->
+    <section id="top" data-v-act="pin" data-v-span="3" data-v-drift="#e9e7e2" aria-label="Барбершоп Бункер в Краснодаре">
+      <div data-v-stage class="hero">
+        <div class="hero__photo">
+          <div class="v-layer hero__stack" data-v-parallax="-0.25">
+            <picture>
+              <source media="(max-width: 860px)" srcset="assets/hero-m.webp">
+              <img class="hero__img" src="assets/hero.webp" alt="" width="1920" height="1080" fetchpriority="high">
+            </picture>
+          </div>
+          <div class="hero__light hero__light--morning" aria-hidden="true"></div>
+          <div class="hero__light hero__light--eve" aria-hidden="true"></div>
+          <div class="hero__wash" aria-hidden="true"></div>
+        </div>
+
+        <figure class="quote" data-v-cue="0 1 0 0" data-v-rise="0">
+          <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span>
+          <p>"...не могу не отметить и удобство записи - можно спокойно выбрать услуги и барбера через сами Яндекс Карты, что просто необычайно удобно"</p>
+          <small><b>Олег Р.</b> · 26 августа 2026 · Яндекс Карты</small>
+        </figure>
+
+        <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.3 0 0.08">
+          <span class="v-label hero__label">Стрижка · борода · камуфляж</span>
+          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Барбершоп в Краснодаре: запись к своему барберу</h1>
+          <p class="v-lede">Мкр Славянский, Заполярная, 37, корп. 4, цокольный этаж. Каждый день с 10:00 до 22:00.</p>
+          <div class="hero__rate">
+            <span class="reviews__stars" style="--r: 5" role="img" aria-label="рейтинг 5,0 из 5"></span><b class="v-nums">5,0</b>
+            <a href="https://yandex.ru/maps/org/bunker/166320417548/" target="_blank" rel="noopener">156 отзывов<span class="hide-s">, 281 оценка</span> на Яндекс Картах</a>
+          </div>
+          <div class="hero__cta">
+            <a class="v-btn" href="https://wa.me/79892677548?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%2C%20%D0%BD%D0%B0%D1%88%D1%91%D0%BB%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5." target="_blank" rel="noopener">Записаться</a>
+            <span class="hero__alt">
+              <a class="hero__tel" href="https://t.me/+79892677548" target="_blank" rel="noopener">или в <b>Telegram</b></a>
+              <a class="hero__tel hero__tel--call" href="tel:+79892677548">позвонить <b>+7 (989) 267-75-48</b></a>
+            </span>
+          </div>
+        </div>
+
+        <div class="shift" data-v-cue="0.3 1 0.08 0">
+          <div>
+            <span class="v-label">Каждый день с 10:00 до 22:00</span>
+            <h2 class="v-display v-display--md">Стрижка, борода или всё сразу</h2>
+          </div>
+          <ol class="shift__list">
+            <li class="shift__win" style="--a: 0; --b: .34">
+              <span class="shift__when"><i aria-hidden="true"></i></span>
+              <b>Стрижка мужская</b>
+              <em class="v-nums">1300&nbsp;руб.</em>
+            </li>
+            <li class="shift__win" style="--a: .33; --b: .67">
+              <span class="shift__when"><i aria-hidden="true"></i></span>
+              <b>Комплекс (стрижка+борода)</b>
+              <em class="v-nums">2000&nbsp;руб.</em>
+            </li>
+            <li class="shift__win" style="--a: .66; --b: 1">
+              <span class="shift__when"><i aria-hidden="true"></i></span>
+              <b>Оформление бороды с распариванием</b>
+              <em class="v-nums">1500&nbsp;руб.</em>
+            </li>
+          </ol>
+          <div class="shift__cta">
+            <a class="v-btn" href="https://wa.me/79892677548?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%2C%20%D0%BD%D0%B0%D1%88%D1%91%D0%BB%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5." target="_blank" rel="noopener">Записаться</a>
+            <span>Цены по данным карточки, уточняйте при записи.</span>
+          </div>
+        </div>
+
+        <div class="clock" aria-hidden="true" data-open="10" data-close="22">
+          <span class="clock__time"><b data-clock>10:00</b><i data-daypart>утро</i></span>
+          <div class="clock__rule">
+            <div class="clock__ticks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="clock__fill"></span>
+            <s class="clock__mark"></s>
+            <span class="clock__lbl" data-open-label>10:00</span>
+            <span class="clock__lbl clock__lbl--close" data-close-label>22:00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · ПРО БУНКЕР: зал с карточки, три факта из карточки и отзывов -->
+    <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#efeeea" id="poka" aria-label="Про Бункер">
+      <div class="v-wrap">
+        <div class="poka__head" data-v-in data-v-stagger="70">
+          <span class="v-label">Мкр Славянский · цокольный этаж</span>
+          <h2 class="v-display v-display--lg">Барбера и услугу выбирают заранее</h2>
+        </div>
+        <div class="poka__grid">
+          <figure class="poka__fig" data-v-reveal="left" data-v-reveal-at="0.22 0.55">
+            <img src="assets/salon.webp" srcset="assets/salon-900.webp 900w, assets/salon.webp 1200w" sizes="(max-width: 860px) 100vw, 36rem" alt="Зал Бункера: кресла вдоль зеркал, деревянные столешницы" width="1200" height="900" loading="lazy" decoding="async">
+            <figcaption>Зал Бункера. Фото с карточки на Яндекс Картах.</figcaption>
+          </figure>
+          <div>
+            <ul class="rows" data-v-in data-v-stagger="80">
+              <li><h3>Барбера выбираете сами</h3><p>В отзывах на Картах хвалят Павла, Даниила и Валерию. Напишите в WhatsApp, к кому и на какое время.</p></li>
+              <li><h3>Стрижку можно показать по фото</h3><p>Принесите фото стрижки, которую хотите: в отзывах пишут, что барбер повторил её по фотографии.</p></li>
+              <li><h3>Вход в цокольный этаж</h3><p>Заполярная ул., 37, корп. 4, мкр Славянский. Работаем каждый день с 10:00 до 22:00.</p></li>
+            </ul>
+            <div class="turn" data-v-in data-v-in-self>
+              <span class="v-label">Что отмечают в отзывах</span>
+              <p class="turn__text">Барберы - <b>99%</b> хороших упоминаний, атмосфера и интерьер - <b>100%</b>.</p>
+              <p class="turn__src">По данным Яндекс Карт: барберы - 88 отзывов, атмосфера - 41, интерьер - 10.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · МАСТЕРА: имена и слова только из отзывов на Картах; фото - зал Бункера с карточки, не портреты мастеров -->
+    <section id="mastera" data-v-act="pin" data-v-span="2.4" data-v-drift="#e9e7e2" aria-label="Барберы из отзывов">
+      <div data-v-stage>
+        <div class="mas">
+          <div class="mas__head" data-v-cue="0 1 0 0" data-v-rise="0">
+            <div>
+              <span class="v-label">Барберы в отзывах на Картах</span>
+              <h2 class="v-display v-display--md">К кому записаться</h2>
+            </div>
+            <ol class="mas__index" aria-hidden="true">
+              <li style="--a: 0; --b: .35">1</li>
+              <li style="--a: .34; --b: .69">2</li>
+              <li style="--a: .68; --b: 1">3</li>
+            </ol>
+          </div>
+          <div class="mas__body">
+            <div class="mas__copy">
+              <article class="mas__one" data-v-cue="0 0.36 0 0.06">
+                <span class="v-label">Барбер</span>
+                <h3 class="v-display v-display--lg">Павел</h3>
+                <p class="mas__quote">"Пришел на стрижку в Павлу, показал пример стрижки по фотографии и ему удалось ее повторить."</p>
+                <p class="mas__src"><b>Даниэль Ф.</b> · 15 сентября 2026</p>
+                <div class="mas__cta">
+                  <a class="v-btn" href="https://wa.me/79892677548?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%20%D0%BA%20%D0%9F%D0%B0%D0%B2%D0%BB%D1%83%2C%20%D0%BD%D0%B0%D1%88%D1%91%D0%BB%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5." target="_blank" rel="noopener">Записаться</a>
+                </div>
+              </article>
+              <article class="mas__one" data-v-cue="0.34 0.7 0.06 0.06">
+                <span class="v-label">Барбер</span>
+                <h3 class="v-display v-display--lg">Даниил</h3>
+                <p class="mas__quote">"Мастер Даниил(если правильно запомнил) очень вежлив, уточнил все пожелания, работал очень аккуратно."</p>
+                <p class="mas__src"><b>Родион Завьялов</b> · 3 декабря 2026</p>
+                <div class="mas__cta">
+                  <a class="v-btn" href="https://wa.me/79892677548?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%20%D0%BA%20%D0%94%D0%B0%D0%BD%D0%B8%D0%B8%D0%BB%D1%83%2C%20%D0%BD%D0%B0%D1%88%D1%91%D0%BB%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5." target="_blank" rel="noopener">Записаться</a>
+                </div>
+              </article>
+              <article class="mas__one" data-v-cue="0.68 1 0.06 0">
+                <span class="v-label">Барбер</span>
+                <h3 class="v-display v-display--lg">Валерия</h3>
+                <p class="mas__quote">"...стригся у Валерии, все очень понравилось, мастер супер, рекомендую данное место"</p>
+                <p class="mas__src"><b>Иван М.</b> · 12 ноября 2026</p>
+                <div class="mas__cta">
+                  <a class="v-btn" href="https://wa.me/79892677548?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%20%D0%BA%20%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B8%2C%20%D0%BD%D0%B0%D1%88%D1%91%D0%BB%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5." target="_blank" rel="noopener">Записаться</a>
+                </div>
+              </article>
+            </div>
+            <div class="mas__fig">
+              <figure data-v-cue="0 0.36 0 0.06" data-v-rise="0">
+                <img src="assets/master-1.webp" srcset="assets/master-1-480.webp 480w, assets/master-1.webp 900w" sizes="(max-width: 860px) 100vw, 30rem" alt="Кресло барбера и вывеска Бункера на синей стене" width="900" height="1200" loading="lazy" decoding="async">
+              </figure>
+              <figure data-v-cue="0.34 0.7 0.06 0.06" data-v-rise="0">
+                <img src="assets/master-2.webp" srcset="assets/master-2-480.webp 480w, assets/master-2.webp 900w" sizes="(max-width: 860px) 100vw, 30rem" alt="Дисковый телефон и логотип Бункера на стене зала" width="900" height="1200" loading="lazy" decoding="async">
+              </figure>
+              <figure data-v-cue="0.68 1 0.06 0" data-v-rise="0">
+                <img src="assets/master-3.webp" srcset="assets/master-3-480.webp 480w, assets/master-3.webp 900w" sizes="(max-width: 860px) 100vw, 30rem" alt="Противогаз и вывеска Бункера: декор зала" width="900" height="1200" loading="lazy" decoding="async">
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · ДОКАЗАТЕЛЬСТВО: работы с карточки, лупа -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#efeeea" id="raboty" aria-label="Работы барберов">
+      <div class="v-wrap">
+        <div class="works__head" data-v-in data-v-stagger="70">
+          <span class="v-label">Работы</span>
+          <h2 class="v-display v-display--lg">Стрижки и бороды Бункера</h2>
+          <p class="v-body">Фото с карточки барбершопа на Яндекс Картах. Нажмите на фото, чтобы рассмотреть: второе нажатие приближает.</p>
+        </div>
+        <div class="works" data-v-in data-v-stagger="60">
+          <figure class="work" tabindex="0" role="button" aria-label="Открыть фото: Мужская стрижка с переходом и оформленная борода" data-full="assets/g/003.webp" data-cap="Мужская стрижка с переходом и оформленная борода"><img src="assets/g/003-s.webp" alt="Мужская стрижка с переходом и оформленная борода" width="540" height="720" loading="lazy" decoding="async"><span class="work__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><figcaption>Мужская стрижка с переходом и оформленная борода</figcaption></figure>
+          <figure class="work" tabindex="0" role="button" aria-label="Открыть фото: Стрижка с объёмом сверху и переходом на висках" data-full="assets/g/013.webp" data-cap="Стрижка с объёмом сверху и переходом на висках"><img src="assets/g/013-s.webp" alt="Стрижка с объёмом сверху и переходом на висках" width="540" height="720" loading="lazy" decoding="async"><span class="work__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><figcaption>Стрижка с объёмом сверху и переходом на висках</figcaption></figure>
+          <figure class="work" tabindex="0" role="button" aria-label="Открыть фото: Удлинённая мужская стрижка" data-full="assets/g/023.webp" data-cap="Удлинённая мужская стрижка"><img src="assets/g/023-s.webp" alt="Удлинённая мужская стрижка" width="540" height="720" loading="lazy" decoding="async"><span class="work__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><figcaption>Удлинённая мужская стрижка</figcaption></figure>
+          <figure class="work" tabindex="0" role="button" aria-label="Открыть фото: Короткая стрижка и длинная борода" data-full="assets/g/009.webp" data-cap="Короткая стрижка и длинная борода"><img src="assets/g/009-s.webp" alt="Короткая стрижка и длинная борода" width="540" height="720" loading="lazy" decoding="async"><span class="work__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><figcaption>Короткая стрижка и длинная борода</figcaption></figure>
+          <figure class="work" tabindex="0" role="button" aria-label="Открыть фото: Стрижка и оформленная борода" data-full="assets/g/015.webp" data-cap="Стрижка и оформленная борода"><img src="assets/g/015-s.webp" alt="Стрижка и оформленная борода" width="540" height="720" loading="lazy" decoding="async"><span class="work__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><figcaption>Стрижка и оформленная борода</figcaption></figure>
+          <figure class="work" tabindex="0" role="button" aria-label="Открыть фото: Оформление бороды опасной бритвой" data-full="assets/g/012.webp" data-cap="Оформление бороды опасной бритвой"><img src="assets/g/012-s.webp" alt="Оформление бороды опасной бритвой" width="540" height="720" loading="lazy" decoding="async"><span class="work__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></span><figcaption>Оформление бороды опасной бритвой</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 · ВЫБОР: прайс с карточки как есть -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#e9e7e2" id="ceny" aria-label="Услуги и цены">
+      <div class="v-wrap prices">
+        <div>
+          <div class="prices__head" data-v-in data-v-stagger="60">
+            <span class="v-label">Прайс</span>
+            <h2 class="v-display v-display--lg">Услуги и цены</h2>
+            <span class="prices__fresh">Цены по данным карточки, уточняйте при записи</span>
+          </div>
+          <ul class="plist" data-v-in data-v-stagger="50">
+            <li><span class="name">Стрижка мужская</span><span class="price v-nums">1300&nbsp;руб.</span></li>
+            <li><span class="name">Оформление бороды сухое</span><span class="price v-nums">1000&nbsp;руб.</span></li>
+            <li><span class="name">Комплекс (стрижка+борода)</span><span class="price v-nums">2000&nbsp;руб.</span></li>
+            <li><span class="name">Стрижка детская</span><span class="price v-nums">1000&nbsp;руб.</span></li>
+            <li><span class="name">Камуфляж</span><span class="price v-nums">800&nbsp;руб.</span></li>
+            <li><span class="name">Воск</span><span class="price v-nums">200&nbsp;руб.</span></li>
+            <li><span class="name">Оформление бороды с распариванием</span><span class="price v-nums">1500&nbsp;руб.</span></li>
+            <li><span class="name">Окантовка</span><span class="price v-nums">500&nbsp;руб.</span></li>
+            <li><span class="name">Стрижка под 1 насадку</span><span class="price v-nums">500&nbsp;руб.</span></li>
+          </ul>
+        </div>
+        <aside class="prices__aside" data-v-in data-v-in-self>
+          <div class="incl" data-v-tilt="5">
+            <figure class="incl__img"><img src="assets/tools.webp" alt="Машинка и триммер на рабочем месте барбера" width="900" height="675" loading="lazy" decoding="async"></figure>
+            <span class="v-label">Запись</span>
+            <p>Напишите услугу, барбера и удобное время - в WhatsApp или Telegram.</p>
+            <div class="cta">
+              <a class="v-btn" href="https://wa.me/79892677548?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%2C%20%D0%BD%D0%B0%D1%88%D1%91%D0%BB%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5." target="_blank" rel="noopener">Записаться</a>
+              <a href="https://t.me/+79892677548" target="_blank" rel="noopener">или в Telegram</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6 · АТМОСФЕРА: зал ожидания с карточки, факты из фото и отзывов -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#efeeea" id="atmosfera" aria-label="Бункер изнутри">
+      <div class="v-wrap">
+        <figure class="atm__fig">
+          <div class="v-layer" data-v-parallax="0.4">
+            <img src="assets/lounge.webp" srcset="assets/lounge-900.webp 900w, assets/lounge.webp 1280w" sizes="(max-width: 860px) 100vw, 76rem" alt="Зона ожидания: армейский ящик с маркировкой и столик на ножках из гильз" width="1280" height="853" loading="lazy" decoding="async">
+          </div>
+        </figure>
+        <div class="atm">
+          <div class="atm__head" data-v-in data-v-stagger="60">
+            <span class="v-label">Внутри</span>
+            <h2 class="v-display v-display--md">Бункер изнутри</h2>
+            <p>То, что видно на фото с карточки и о чём пишут в отзывах.</p>
+          </div>
+          <ul data-v-in data-v-stagger="80">
+            <li class="fact"><b>Интерьер бункера</b><span>Армейские ящики, противогаз, дисковый телефон и вывеска "Стрижем и бреем" на синей стене.</span></li>
+            <li class="fact"><b>Атмосфера</b><span>"Впервые сходил в барбершоп, в "бункере" приятная атмосфера" - Иван М.</span></li>
+            <li class="fact"><b>Уход за бородой</b><span>На полках - бальзамы и масла для бороды, их видно на фото с карточки.</span></li>
+            <li class="fact"><b>Без выходных</b><span>Каждый день с 10:00 до 22:00, мкр Славянский, цокольный этаж.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · ДОВЕРИЕ: отзывы с Яндекс Карт, дословно -->
+    <section class="v-section" data-v-act="flow" data-v-drift="#e9e7e2" id="otzyvy" aria-label="Отзывы с Яндекс Карт">
+      <div class="v-wrap reviews">
+        <div class="reviews__head" data-v-in data-v-stagger="60">
+          <div>
+            <span class="v-label">Отзывы</span>
+            <h2 class="v-display v-display--md">Что пишут на Яндекс Картах</h2>
+            <p class="reviews__fact">Скопированы с карточки без правок.</p>
+          </div>
+          <div class="reviews__rating">
+            <span class="reviews__num v-nums">5,0</span>
+            <span class="reviews__stars" style="--r: 5" role="img" aria-label="рейтинг 5,0 из 5"></span>
+            <span class="v-soft">156 отзывов, 281 оценка</span>
+            <a class="v-btn reviews__more" href="https://yandex.ru/maps/org/bunker/166320417548/" target="_blank" rel="noopener">Читать все отзывы на Яндекс Картах</a>
+          </div>
+        </div>
+        <ul class="reviews__list" data-v-in data-v-stagger="90">
+          <li class="reviews__item reviews__item--big">
+            <p class="reviews__text">"Был тут впервые. Мастер Даниил(если правильно запомнил) очень вежлив, уточнил все пожелания, работал очень аккуратно. Стрижка мне понравилась, бороду(если это можно назвать бородой) подправил гармонично к причёске. Зачёт"</p>
+            <p class="reviews__meta"><b>Родион Завьялов</b> · 3 декабря 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
+          </li>
+          <li class="reviews__item">
+            <p class="reviews__text">"Пришел на стрижку в Павлу, показал пример стрижки по фотографии и ему удалось ее повторить. Мне все очень понравилось! Не бойтесь записываться к данному барберу, я думаю, он вас не разочарует."</p>
+            <p class="reviews__meta"><b>Даниэль Ф.</b> · 15 сентября 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
+          </li>
+          <li class="reviews__item">
+            <p class="reviews__text">"Впервые сходил в барбершоп, в "бункере" приятная атмосфера , стригся у Валерии, все очень понравилось, мастер супер, рекомендую данное место"</p>
+            <p class="reviews__meta"><b>Иван М.</b> · 12 ноября 2026 · <span class="reviews__stars reviews__stars--sm" style="--r: 5" role="img" aria-label="оценка 5 из 5"></span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8 · ДЕЙСТВИЕ: запись -->
+    <section data-v-act="pin" data-v-span="1.3" data-v-drift="#efeeea" id="zapis" aria-label="Записаться">
+      <div data-v-stage>
+        <div class="close" data-v-spotlight>
+          <div class="close__inner">
+            <div data-v-cue="0.04">
+              <h2 class="v-display v-display--lg">Напишите, к кому и когда</h2>
+              <p class="v-lede">Услугу, барбера и удобное время - в WhatsApp или Telegram. Не любите писать - позвоните.</p>
+              <div class="close__cta">
+                <a class="v-btn" href="https://wa.me/79892677548?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D1%83%2C%20%D0%BD%D0%B0%D1%88%D1%91%D0%BB%20%D0%B2%D0%B0%D1%81%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%B9%D1%82%D0%B5." target="_blank" rel="noopener" data-v-magnet="0.22" data-v-rise="0">Записаться</a>
+                <a class="close__tel" href="tel:+79892677548">+7 (989) 267-75-48</a>
+              </div>
+              <a class="close__alt" href="https://t.me/+79892677548" target="_blank" rel="noopener">Написать в Telegram</a>
+            </div>
+            <div class="close__meta" data-v-cue="0.1">
+              <span><b>Часы работы</b>Ежедневно 10:00-22:00</span>
+              <span><b>Адрес</b>Краснодар, мкр Славянский, Заполярная ул., 37, корп. 4 (цокольный этаж)</span>
+              <span><b>Как добраться</b><a href="https://yandex.ru/maps/org/bunker/166320417548/" target="_blank" rel="noopener">Бункер на Яндекс Картах</a></span>
+            </div>
+          </div>
+          <footer class="foot">
+            <span>Бункер · барбершоп · Краснодар</span>
+            <a class="foot__vk" href="https://vk.ru/public212372252" target="_blank" rel="noopener" aria-label="Бункер ВКонтакте"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="currentColor"/><path d="M12.8 17c-5.1 0-8-3.5-8.1-9.3h2.6c.1 4.3 2 6.1 3.5 6.5V7.7h2.4v3.7c1.5-.2 3-1.9 3.5-3.7h2.4c-.4 2.3-2.1 4-3.3 4.7 1.2.6 3.1 2 3.8 4.6h-2.7c-.6-1.8-2-3.1-3.8-3.3V17h-.3z" fill="#efeeea"/></svg>ВКонтакте</a>
+            <span class="foot__more">Мужские стрижки и борода - по записи</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+  <div class="lb__scroll" id="lbScroll"><img class="lb__img" id="lbImg" alt=""></div>
+  <p class="lb__cap" id="lbCap"></p>
+  <button class="lb__btn lb__close" id="lbClose" type="button" aria-label="Закрыть"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="lb__btn lb__prev" id="lbPrev" type="button" aria-label="Предыдущее фото"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="lb__btn lb__next" id="lbNext" type="button" aria-label="Следующее фото"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  // На телефоне пины короче: data-v-span из CSS не поменять, правим атрибут до монтирования.
+  if (window.matchMedia('(max-width: 860px)').matches) {
+    document.getElementById('top').setAttribute('data-v-span', '2.6');
+    document.getElementById('mastera').setAttribute('data-v-span', '2.2');
+    // на телефоне цитата лежит на фото там же, где кнопка расписания: уходит вместе с оффером
+    document.querySelector('#top .quote').setAttribute('data-v-cue', '0 0.3 0 0.08');
+  }
+  Vibe.mount(document.querySelector('.v-page'));
+
+  // Шапка: подложка после 40 px прокрутки, чтобы текст секций не просвечивал.
+  (function () {
+    var bar = document.querySelector('.bar'), on = null;
+    function tick() { var s = window.scrollY > 40; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
+    window.addEventListener('scroll', tick, { passive: true }); tick();
+  })();
+
+  // Фирменный ход «рабочее место проходит день»: свет, бегунок и подсветка строк живут в CSS от --v-p;
+  // скрипт ведёт часы от открытия до закрытия (10:00-22:00) с шагом 15 минут.
+  (function () {
+    var act = document.getElementById('top'), clock = act.querySelector('.clock');
+    var out = clock.querySelector('[data-clock]'), part = clock.querySelector('[data-daypart]');
+    var open = parseFloat(clock.getAttribute('data-open')) || 10, close = parseFloat(clock.getAttribute('data-close')) || 22;
+    var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+    var hm = function (h) { var m = Math.round(h * 4) * 15; return pad(Math.floor(m / 60)) + ':' + pad(m % 60); };
+    clock.querySelector('[data-open-label]').textContent = hm(open);
+    clock.querySelector('[data-close-label]').textContent = hm(close);
+    var last = '', live = false;
+    function tick() {
+      var p = parseFloat(getComputedStyle(act).getPropertyValue('--v-p')) || 0;
+      var t = hm(open + (close - open) * p), d = p < 0.33 ? 'утро' : p < 0.66 ? 'день' : 'вечер';
+      if (t + d !== last) { last = t + d; out.textContent = t; part.textContent = d; }
+      if (live) requestAnimationFrame(tick);
+    }
+    new IntersectionObserver(function (es) { live = es[0].isIntersecting; if (live) tick(); }).observe(act);
+    tick();
+  })();
+
+  // Лупа: нажатие открывает фото, второе приближает, стрелки листают, крестик и Esc закрывают.
+  (function () {
+    var works = [].slice.call(document.querySelectorAll('.work'));
+    var lb = document.getElementById('lb'), sc = document.getElementById('lbScroll'), img = document.getElementById('lbImg'), cap = document.getElementById('lbCap');
+    var cur = 0, last = null;
+    function show(i) {
+      cur = (i + works.length) % works.length;
+      var w = works[cur];
+      sc.classList.remove('is-zoom'); img.src = w.dataset.full; img.alt = w.dataset.cap; cap.textContent = w.dataset.cap + ' (' + (cur + 1) + ' из ' + works.length + ')';
+    }
+    function open(i) { last = document.activeElement; show(i); lb.hidden = false; lb.classList.add('is-open'); document.documentElement.style.overflow = 'hidden'; document.getElementById('lbClose').focus(); }
+    function close() { lb.classList.remove('is-open'); lb.hidden = true; document.documentElement.style.overflow = ''; if (last) last.focus(); }
+    function zoom(e) {
+      var r = img.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+      if (sc.classList.contains('is-zoom')) { sc.classList.remove('is-zoom'); return; }
+      sc.classList.add('is-zoom');
+      img.style.width = Math.round(r.width * 2.2) + 'px';
+      sc.scrollLeft = fx * img.offsetWidth - sc.clientWidth / 2 + 16;
+      sc.scrollTop = fy * img.offsetHeight - sc.clientHeight / 2 + 56;
+    }
+    img.addEventListener('click', zoom);
+    new MutationObserver(function () { if (!sc.classList.contains('is-zoom')) img.style.width = ''; }).observe(sc, { attributes: true, attributeFilter: ['class'] });
+    works.forEach(function (w, i) {
+      w.addEventListener('click', function () { open(i); });
+      w.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); } });
+    });
+    document.getElementById('lbClose').addEventListener('click', close);
+    document.getElementById('lbPrev').addEventListener('click', function () { show(cur - 1); });
+    document.getElementById('lbNext').addEventListener('click', function () { show(cur + 1); });
+    sc.addEventListener('click', function (e) { if (e.target === sc) close(); });
+    document.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(cur - 1); else if (e.key === 'ArrowRight') show(cur + 1);
+    });
+  })();
+</script>
+</body>
+</html>
